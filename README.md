@@ -3,7 +3,6 @@
 # Description
 
 
-
 This project analyzes a business sales dataset containing 3,900 transactions across different countries, customers, product categories, and pricing data.
 
 <aside>
@@ -25,7 +24,6 @@ This model helps businesses estimate profitability before finalizing a sale, opt
 
 # Usefulness
 
----
 
 Since most businesses often struggle to understand the following:
 
@@ -39,14 +37,12 @@ This ML model allows clear, data-driven prediction of expected profit for any ne
 
 # ML Task
 
----
 
 **“Regression Problem”**
 Target variable → **Profit/Loss**
 
 # About Dataset
 
----
 
 - Source: Kaggle
 - Rows: ~3,900
@@ -73,6 +69,5 @@ The dataset is well suited for:
 
 # Author
 
----
 
 **Tarek ANAKKAR**
