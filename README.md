@@ -1,6 +1,4 @@
 # Business-Sales-Profit-Prediction
-# Description
-
 
 This project analyzes a business sales dataset containing 3,900 transactions across different countries, customers, product categories, and pricing data.
 
